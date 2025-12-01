@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Login Page</title>
+	<style>
+    body{
+		margin: 271px 0px 271px 50px;
+		/* background-color: #201E43; */
+	background-image: url("./login-image.jpg");
+	background-repeat: no-repeat;
+	height: fit-content;
+	background-size: cover;
+	background-position: center;
+		
+	}
+	form{
+        width: 50%;
+		display: flex;
+		flex-direction: column;
+	}
+	.box{
+		border:2px solid white;
+		background-color: #EEEEEE;
+		margin: 15px;
+		padding: 13px;
+		border-radius: 20px;
+		font-size: 20px;
+	}
+	.login{
+		/* background-color: #134B70; */
+	}
+	
+	</style>
+</head>
+<body>
+	<center>
+        <form >
+			<input class="box" type="text" placeholder="Username" >
+			<input class="box" type="password" placeholder="password">
+			<button class="login box">Login</button>
+		</form>
+	</center>
+</body>
+</html>
